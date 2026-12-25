@@ -15,7 +15,7 @@ L's Game brings classic arcade-style gaming to a compact DIY device. It features
 ## 🕹️ Available Games
 
 | Game | Description |
-
+|---|---|
 | 🐍 Snake | Control the snake, eat food, and avoid hitting walls or yourself. |
 | 🏓 Pong | Play a simple paddle game. The first to reach 5 points wins. |
 | 🚗 Car Dodge | Move left and right to avoid incoming traffic. |
@@ -24,7 +24,7 @@ L's Game brings classic arcade-style gaming to a compact DIY device. It features
 ## 🧰 Hardware Components
 
 | Component | Quantity |
-
+|---|---|
 | ESP32 Development Board | 1 |
 | 0.96-inch OLED Display (128×64, SSD1306, I2C) | 1 |
 | Joystick Module | 1 |
@@ -55,9 +55,15 @@ L's Game brings classic arcade-style gaming to a compact DIY device. It features
 
 **⚠️ Important:** Power the joystick module using 3.3V, not 5V, to protect the ESP32.
 
-### 📐 Circuit Diagram
+## 📸 Hardware Preview
 
-![L's Game Circuit Diagram](images/circuit-diagram.png)
+![L's Game Hardware](preview.jpeg)
+![L's Game Hardware](menu page.jpeg)
+
+
+## 🔌 Circuit Diagram
+
+![Circuit Diagram](Screenshot 2026-12-26 044306.png)
 
 *ESP32 connections with the OLED display and joystick module.*
 
