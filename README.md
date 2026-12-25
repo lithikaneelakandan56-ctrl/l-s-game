@@ -58,7 +58,7 @@ L's Game brings classic arcade-style gaming to a compact DIY device. It features
 ## 📸 Hardware Preview
 
 ![L's Game Hardware](preview.jpeg)
-![L's Game Hardware](menu%20page.jpeg)
+![L's Game Hardware](<menu page .jpeg>)
 
 ## 🔌 Circuit Diagram
 
