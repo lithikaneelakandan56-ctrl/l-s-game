@@ -58,12 +58,11 @@ L's Game brings classic arcade-style gaming to a compact DIY device. It features
 ## 📸 Hardware Preview
 
 ![L's Game Hardware](preview.jpeg)
-![L's Game Hardware](menu page.jpeg)
-
+![L's Game Hardware](menu%20page.jpeg)
 
 ## 🔌 Circuit Diagram
 
-![Circuit Diagram](Screenshot 2026-12-26 044306.png)
+![Circuit Diagram](Screenshot%202026-12-26%20044306.png)
 
 *ESP32 connections with the OLED display and joystick module.*
 
